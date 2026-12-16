@@ -296,7 +296,7 @@ fruits = ['banana', 'orange', 'mango', 'lemon']
 for i in range(len(fruits) - 1, -1, -1):
   print(fruits[i])
 
-from countries_data import countries_data 
+from data.countries_data import countries_data 
 
 # 3. Go to the data folder and use the countries_data.py file. 
 
